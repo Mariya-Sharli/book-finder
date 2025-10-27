@@ -1,0 +1,34 @@
+# 📚 Book Finder — Take-Home Challenge Submission
+
+## 👩‍💻 Developer
+**Name:** Mariya Sharli  
+**Challenge:** Take-Home Challenge — React Web Application  
+**User Need Chosen:** Book Finder (for Alex, the college student)
+
+---
+
+## 🧠 Project Overview
+Alex, a college student, wants a simple web app to search for books by title and view useful details like author, cover, and publish year.  
+This **Book Finder** app fulfills that need using the **Open Library API**.
+
+---
+
+## 🚀 Features
+- 🔍 **Search** books by title using Open Library’s public API  
+- 📖 Displays **cover image, author name, and first published year**  
+- ⏭️ **Pagination** — easily browse through multiple pages of results  
+- ⭐ **Favorites** — save favorite books using `localStorage` (they stay even after refresh)  
+- 🌐 Direct **link to OpenLibrary page** for more info  
+- 💡 Clean and responsive UI (built using plain CSS)
+
+---
+
+## 🧰 Tech Stack
+| Category | Technology |
+|-----------|-------------|
+| Framework | React |
+| Styling | CSS |
+| State Management | React useState + useEffect |
+| API | [Open Library Search API](https://openlibrary.org/developers/api) |
+
+**Example API Endpoint:**  
